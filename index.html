@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MODE &mdash; Where Fashion Becomes Editorial</title>
+  <meta name="description" content="MODE is a luxury digital fashion magazine covering runway, red carpet, tailoring, and haute couture.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="folio-tab">MODE &mdash; Issue No. 01</div>
+
+  <header class="site-header" id="siteHeader">
+    <a href="index.html" class="brand">MODE</a>
+    <nav>
+      <ul class="main-nav">
+        <li><a href="index.html#featured">Featured</a></li>
+        <li><a href="index.html#latest">Latest</a></li>
+        <li><a href="index.html#trending">Trending</a></li>
+        <li><a href="index.html#spotlight">Spotlight</a></li>
+        <li><a href="index.html#gallery">Gallery</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span>
+    </button>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html#featured">Featured</a>
+    <a href="index.html#latest">Latest</a>
+    <a href="index.html#trending">Trending</a>
+    <a href="index.html#spotlight">Spotlight</a>
+    <a href="index.html#gallery">Gallery</a>
+  </div>
+
+  <section class="hero">
+    <div class="hero-top">
+      <div class="issue">Issue No. 01</div>
+      <div class="theme">Current Theme<span>Luxury &amp; Modern Elegance</span></div>
+    </div>
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=2069&auto=format&fit=crop" alt="Model in a tailored evening look walking a runway" />
+    </div>
+    <div class="ambient-strips"><span></span><span></span><span></span></div>
+    <div class="hero-content">
+      <h1 class="hero-logo"><span>MODE</span></h1>
+      <p class="hero-tagline">Where Fashion Becomes Editorial.</p>
+    </div>
+    <div class="scroll-indicator"><span class="line"></span>Scroll to Explore</div>
+  </section>
+
+  <section class="section" id="featured">
+    <div class="strip strip--h thick" style="top:0;"></div>
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">On the Cover</span>
+          <h2>Featured Stories</h2>
+        </div>
+        <a href="#latest" class="view-all">View All Stories &rarr;</a>
+      </div>
+      <div class="featured-grid reveal-stagger" id="featuredGrid"></div>
+    </div>
+  </section>
+
+  <section class="section bg-card" id="latest">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Fresh on MODE</span>
+          <h2>Latest Articles</h2>
+        </div>
+        <a href="#trending" class="view-all">See What's Trending &rarr;</a>
+      </div>
+      <div class="masonry reveal" id="masonryGrid"></div>
+    </div>
+  </section>
+
+  <!-- ================= TRENDING ================= -->
+  <section class="section tight" id="trending">
+    <div class="strip strip--h" style="top:0;"></div>
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">This Month</span>
+          <h2>Trending Now</h2>
+        </div>
+      </div>
+    </div>
+    <div class="trending-scroller reveal" id="trendingScroller"></div>
+  </section>
+
+  <!-- ================= DESIGNER SPOTLIGHT ================= -->
+  <section class="section" id="spotlight" style="padding-top:0;">
+    <div class="container">
+      <div class="spotlight reveal">
+        <div class="spotlight-media">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1600&auto=format&fit=crop" alt="Close-up of hand embroidery on a couture atelier garment" />
+        </div>
+        <div class="spotlight-body">
+          <span class="eyebrow">Designer Spotlight</span>
+          <h2>Inside the Ateliers</h2>
+          <p>Behind every couture gown are the hands of drapers, embroiderers, and tailleurs&mdash;some trained for over a decade before touching a single couture-level stitch. This month, MODE goes inside the workshops that keep haute couture alive.</p>
+          <p>A single evening gown can take over a thousand hours to complete, passing through a dozen specialists before it ever reaches a runway.</p>
+          <a href="article.html?slug=inside-the-ateliers-a-designer-spotlight" class="cta">Read the Feature &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+  <section class="section bg-card" id="gallery">
+    <div class="strip strip--v" style="left:0;"></div>
+    <div class="gallery-grid">
+      <figure class="tall">
+        <img src="img1.jpg" alt="Street Style">
+      </figure>
+      <figure class="wide">
+        <img src="img2.jpg" alt="Editorial Fashion">
+      </figure>
+      <figure>
+        <img src="img3.jpg" alt="Wardrobe">
+      </figure>
+      <figure class="tall">
+        <img src="img4.jpg" alt="Red Collection">
+      </figure>
+      <figure>
+        <img src="img5.jpg" alt="Studio Portrait">
+      </figure>
+      <figure class="wide">
+        <img src="img6.jpg" alt="Neon Editorial">
+      </figure>
+      <figure>
+        <img src="img7.jpg" alt="Collection">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= TIMELINE ================= -->
+  <section class="section" id="timeline">
+    <div class="strip strip--h thick" style="top:0;"></div>
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">A Century in Fashion</span>
+          <h2>Fashion Timeline</h2>
+        </div>
+      </div>
+      <div class="timeline-track" id="timelineTrack"></div>
+    </div>
+  </section>
+
+  <!-- ================= NEWSLETTER ================= -->
+  <section class="newsletter reveal">
+    <span class="eyebrow">Subscribe</span>
+    <h2>Editorial, delivered.</h2>
+    <p>Join the MODE list for early access to new stories, runway reports, and the occasional note from our editors.</p>
+    <form class="newsletter-form" id="newsletterForm">
+      <label for="newsletterEmail" class="sr-only" style="position:absolute;left:-9999px;">Email address</label>
+      <input type="email" id="newsletterEmail" placeholder="Your email address" required />
+      <button type="submit">Subscribe &rarr;</button>
+    </form>
+    <p class="newsletter-note" id="newsletterNote">No spam. Unsubscribe anytime.</p>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand-col">
+        <div class="footer-brand">MODE</div>
+        <p>A luxury editorial magazine covering runway, red carpet, tailoring, and the ateliers behind the world's most influential fashion houses.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Sections</h5>
+        <ul>
+          <li><a href="index.html#featured">Featured</a></li>
+          <li><a href="index.html#latest">Latest Articles</a></li>
+          <li><a href="index.html#trending">Trending</a></li>
+          <li><a href="index.html#spotlight">Spotlight</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Magazine</h5>
+        <ul>
+          <li><a href="#">About MODE</a></li>
+          <li><a href="#">Editorial Team</a></li>
+          <li><a href="#">Advertise</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 MODE Magazine. All rights reserved.</span>
+      <div class="social-icons">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2c2.7 0 3 .01 4.1.06 1.1.05 1.8.22 2.4.46.7.27 1.2.63 1.7 1.13.5.5.86 1 1.13 1.7.24.6.41 1.3.46 2.4.05 1.1.06 1.4.06 4.1s-.01 3-.06 4.1c-.05 1.1-.22 1.8-.46 2.4-.27.7-.63 1.2-1.13 1.7-.5.5-1 .86-1.7 1.13-.6.24-1.3.41-2.4.46-1.1.05-1.4.06-4.1.06s-3-.01-4.1-.06c-1.1-.05-1.8-.22-2.4-.46-.7-.27-1.2-.63-1.7-1.13-.5-.5-.86-1-1.13-1.7-.24-.6-.41-1.3-.46-2.4C2 15 2 14.7 2 12s.01-3 .06-4.1c.05-1.1.22-1.8.46-2.4.27-.7.63-1.2 1.13-1.7.5-.5 1-.86 1.7-1.13.6-.24 1.3-.41 2.4-.46C9 2 9.3 2 12 2zm0 5a5 5 0 100 10 5 5 0 000-10zm0 8.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zm5.2-8.4a1.2 1.2 0 100-2.4 1.2 1.2 0 000 2.4z"/></svg></a>
+        <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12c0 4.2 2.6 7.8 6.3 9.3-.1-.8-.2-2 0-2.9l1.3-5.6s-.3-.7-.3-1.6c0-1.5.9-2.7 2-2.7.9 0 1.4.7 1.4 1.6 0 1-.6 2.4-1 3.7-.3 1.1.5 2 1.6 2 1.9 0 3.2-2.4 3.2-5.3 0-2.2-1.5-3.8-4.2-3.8-3.1 0-5 2.3-5 4.8 0 .9.3 1.5.7 2 .2.2.2.3.1.5l-.3 1c-.1.3-.3.4-.6.3-1.6-.7-2.3-2.4-2.3-4.4 0-3.3 2.8-7.2 8.3-7.2 4.4 0 7.4 3.2 7.4 6.7 0 4.5-2.4 7.9-6 7.9-1.2 0-2.3-.6-2.7-1.4l-.8 3c-.2.9-.7 1.9-1.1 2.6.9.3 1.9.4 2.9.4 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
+        <a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.5 3h3l-7 8 8 10h-6.4l-5-6.3L3.8 21H.8l7.5-8.6L.6 3H7l4.6 5.8L17.5 3zm-1.1 16h1.8L7.7 5H5.8l10.6 14z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
